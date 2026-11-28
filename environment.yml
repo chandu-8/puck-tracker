@@ -2,8 +2,7 @@
 #   conda env create -f environment.yml
 #   conda activate puck-tracker
 #
-# The patched pystk2 is NOT installed here: it needs OS-specific build steps.
-# After creating the environment, follow README step 2 to install it.
+# The patched pystk2 is NOT installed here
 
 name: puck-tracker
 channels:
