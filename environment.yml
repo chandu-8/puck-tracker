@@ -1,0 +1,21 @@
+# Conda environment for the puck-tracker project.
+#   conda env create -f environment.yml
+#   conda activate puck-tracker
+#
+# The patched pystk2 is NOT installed here: it needs OS-specific build steps.
+# After creating the environment, follow README step 2 to install it.
+
+name: puck-tracker
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - numpy
+  - pillow
+  - matplotlib
+  - tqdm
+  - pip:
+      - torch
+      - torchvision
+      - timm
