@@ -14,3 +14,9 @@ runs/
 .DS_Store
 .vscode/
 .idea/
+
+# Evaluation outputs
+fake/
+results*/
+vit_predictions/
+data_labels/
